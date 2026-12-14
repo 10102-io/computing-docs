@@ -136,8 +136,8 @@ sequenceDiagram
 
 The registry on its own is a **readiness step, not an enforcement
 mechanism**. Nothing in it can move funds, veto a transaction, or stop an
-attacker. Its value is the provable pre-break timestamp, which enforcement
-layers can honor. The first such layer is live: the
+attacker. Its value is the dated record of the registration, which
+enforcement layers can honor. The first such layer is live: the
 [Shield Vault](shield-vault.md) reads a registry commitment as the secret
 that stops a withdrawal ([Protect a holding](../user-guide/shield.md) is
 the user's side of it). Coins outside it, in a plain wallet or a legacy, are
