@@ -160,8 +160,8 @@ key.
 ## If you made a quantum readiness sheet on Home
 
 That older sheet and a Shield Vault recovery sheet are different things.
-The readiness sheet registered a dated proof that you owned your wallet
-before any quantum break; it moves nothing and stops nothing, and it
+The readiness sheet registered a dated record from your address; it
+moves nothing and stops nothing, and it
 cannot be used here. Keep it: the date is what it is worth. To protect
 coins now, open a holding and make its recovery sheet, which is tied to
 that holding, its recovery wallet and this contract. One sheet per

@@ -46,8 +46,9 @@ One vocabulary rule up front: nothing here is "quantum-proof". We say
 If ECDSA breaks, an attacker holding your cracked key is cryptographically
 indistinguishable from you. No future rescue mechanism, whether built by
 10102 or by Ethereum itself, can tell owner from thief at that point,
-**unless a quantum-safe second factor was bound to the account before the
-break**.
+**unless a hash commitment was registered from the account before the
+break**. The only link to the account is the registration transaction
+itself, sent from it.
 
 That is the entire logic of acting now. A commitment (the hash of a secret
 only you hold) stored on-chain today costs one small transaction. Hashes
@@ -135,8 +136,8 @@ sequenceDiagram
 
 The registry on its own is a **readiness step, not an enforcement
 mechanism**. Nothing in it can move funds, veto a transaction, or stop an
-attacker. Its value is the provable pre-break timestamp, which enforcement
-layers can honor. The first such layer is live: the
+attacker. Its value is the dated record of the registration, which
+enforcement layers can honor. The first such layer is live: the
 [Shield Vault](shield-vault.md) reads a registry commitment as the secret
 that stops a withdrawal ([Protect a holding](../user-guide/shield.md) is
 the user's side of it). Coins outside it, in a plain wallet or a legacy, are

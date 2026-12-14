@@ -90,7 +90,7 @@ Home shows a notice above everything else only when something waits for you:
 
 - **Shield Vault** and **Stake & Shield**: protect a holding against a stolen key. See [Shield Vault](./shield.md).
 - **Assets elsewhere**: other wallets and Bitcoin addresses you watch, and your [wallet alerts](./wallet-alerts.md). The list follows your wallet to every device you [sign in](./authentication.md#sign-in-on-each-device) on.
-- **Quantum readiness**: a dated proof that you owned your wallet before any quantum break. It moves nothing and stops nothing. It opens from the next step or from the details of Your setup. See [Quantum Readiness](../architecture/quantum-readiness.md).
+- **Quantum readiness**: a dated record from your address, dated by its Ethereum block, that future recovery tools could read. It moves nothing and stops nothing. It opens from the next step or from the details of Your setup. See [Quantum Readiness](../architecture/quantum-readiness.md).
 - **Save** and **Heirloom**: put money aside until a date, or send a gift that opens later. See [Save](./save.md) and [Heirloom](./heirloom.md).
 
 On the test network, the products built on legacies and timelocks are not on Home; see [Networks](./authentication.md#networks). In [Cypherpunk Mode](./hide-amounts-and-cypherpunk-mode.md#cypherpunk-mode) there is no Home page like this one: the app opens on your legacies.
